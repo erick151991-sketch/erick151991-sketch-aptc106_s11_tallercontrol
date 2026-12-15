@@ -1,0 +1,76 @@
+/* Tema del proyecto. Se mantienen los dos colores del prototipo de la
+   semana 9: el azul oscuro de la barra y el naranjo de las acciones. */
+:root {
+  --ion-color-primary: #0d1b26;
+  --ion-color-primary-rgb: 13, 27, 38;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0b1721;
+  --ion-color-primary-tint: #25323c;
+
+  --ion-color-secondary: #e8710a;
+  --ion-color-secondary-rgb: 232, 113, 10;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #cc6309;
+  --ion-color-secondary-tint: #ea7f23;
+
+  --ion-background-color: #f2f4f7;
+  --ion-background-color-rgb: 242, 244, 247;
+}
+
+/* El subtítulo que acompaña al título de cada barra superior. */
+.subtitulo {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+
+/* Fila de etiqueta y valor que se repite en el detalle y en el perfil. */
+.dato {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  font-size: 14px;
+}
+
+.dato:last-child {
+  border-bottom: none;
+}
+
+.dato .etiqueta {
+  color: #5b6b7a;
+}
+
+.dato .valor {
+  font-weight: 600;
+  text-align: right;
+}
+
+.aviso {
+  background: #fff4e5;
+  border: 1px solid #f0c48a;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #7a4b10;
+  margin: 12px;
+}
+
+.vacio {
+  text-align: center;
+  color: #7a8794;
+  font-size: 14px;
+  padding: 32px 16px;
+}
+
+/* La etiqueta de estado dentro de la cabecera de una tarjeta se estira a
+   todo el ancho si no se la alinea, porque la cabecera es un contenedor
+   flexible en columna. */
+ion-card-header ion-badge {
+  align-self: flex-start;
+}
