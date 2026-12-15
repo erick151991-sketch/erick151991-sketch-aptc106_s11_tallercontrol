@@ -6,8 +6,8 @@ publica como aplicacion web y se empaqueta como aplicacion nativa de Android
 y de iOS.
 
 Asignatura: APTC106 Taller de Desarrollo Web y Movil, Universidad Andres
-Bello. Semana 11, Sumativa 4. Integrantes: Luis Almarza Aguilera, Nicolas
-Tobar Gonzalez y Eric Amigo.
+Bello. Semana 11, Sumativa 4. Integrantes: Eric Amigo, Luis Almarza Aguilera y Nicolas
+Tobar Gonzalez.
 
 ## Aplicacion desplegada
 
