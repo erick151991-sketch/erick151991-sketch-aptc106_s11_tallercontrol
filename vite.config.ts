@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react';
 // que el navegador pide los archivos.
 export default defineConfig({
   plugins: [react()],
-  base: '/aptc106_s11_tallercontrol/',
+  base: '/erick151991-sketch-aptc106_s11_tallercontrol/',
   build: {
     outDir: 'docs',
     emptyOutDir: true,
