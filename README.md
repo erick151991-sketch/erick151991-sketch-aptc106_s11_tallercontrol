@@ -11,7 +11,7 @@ Tobar Gonzalez.
 
 ## Aplicacion desplegada
 
-https://nicotob7.github.io/aptc106_s11_tallercontrol/
+https://erick151991-sketch.github.io/erick151991-sketch-aptc106_s11_tallercontrol/
 
 Credenciales de demostracion: `jefetaller` / `taller2026`. Tambien existe un
 acceso sin conexion, en modo de solo lectura, para revisar el prototipo sin
@@ -67,7 +67,7 @@ Android y Xcode sobre macOS para iOS.
 1. Clonar el repositorio y entrar a la carpeta:
 
    ```
-   git clone https://github.com/Nicotob7/aptc106_s11_tallercontrol.git
+   git clone https://github.com/erick151991-sketch/erick151991-sketch-aptc106_s11_tallercontrol
    cd aptc106_s11_tallercontrol
    ```
 
